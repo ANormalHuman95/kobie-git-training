@@ -1,0 +1,3 @@
+Library training project
+Catalogue uses a relational model
+Current phase: planning
