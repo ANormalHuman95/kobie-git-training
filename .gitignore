@@ -1,0 +1,3 @@
+local-settings.txt
+.env
+*.sql
